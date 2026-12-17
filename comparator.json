@@ -1,0 +1,18 @@
+{
+  "challenge_module": "CKLOTMainChallenge",
+  "solution_module": "CKLOTMainSolution",
+  "theorem_names": [
+    "CKLOT.theorem111",
+    "CKLOT.theorem113",
+    "CKLOT.theorem135",
+    "CKLOT.prop_1_3_6",
+    "CKLOT.exists_hamilton_cycles_two_cliques"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

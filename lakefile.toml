@@ -1,0 +1,50 @@
+name = "cklot_main"
+version = "0.1.0"
+defaultTargets = ["CKLOTMain", "CKLOTMainChallenge", "CKLOTMainSolution"]
+requiresModuleSystem = true
+
+[leanOptions]
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0-rc3"
+
+# This revision also replaces the older overfull-criteria revisions pinned by the dependencies below.
+[[require]]
+name = "robust_expansion_palomar"
+git = "https://github.com/jtraverso/overfull-criteria"
+rev = "7d7c28872a1f7e5fdc32cf93e39a5d27c51237c4"
+
+[[require]]
+name = "walecki"
+git = "https://github.com/jtraverso/walecki-decompositions"
+rev = "5e8a6eab7b0c8dacc4eb41b5c480bb90ed449a0e"
+
+[[require]]
+name = "cklot_hd"
+git = "https://github.com/jtraverso/dense-hamilton-decompositions"
+rev = "7243fec7887727e79d09ef3c87530e99556430e1"
+
+[[require]]
+name = "cklot_two_cliques"
+git = "https://github.com/jtraverso/cklot-two-cliques-hamilton-decompositions"
+rev = "9abc84c7fce098c398060c31f78fbce84df19392"
+
+[[require]]
+name = "cklot_bipartite"
+git = "https://github.com/jtraverso/cklot-bipartite-hamilton-decompositions"
+rev = "ae036c39ad1f9825050147a7bde329a4d89f5fca"
+
+[[lean_lib]]
+name = "CKLOTMain"
+globs = ["CKLOTMain.+"]
+
+[[lean_lib]]
+name = "CKLOTMainChallenge"
+roots = ["CKLOTMainChallenge"]
+
+[[lean_lib]]
+name = "CKLOTMainSolution"
+roots = ["CKLOTMainSolution"]
