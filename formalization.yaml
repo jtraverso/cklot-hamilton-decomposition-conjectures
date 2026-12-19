@@ -106,7 +106,7 @@ related_formalizations:
   - id: "PALOMAR-2026-11-30-000040 (jtraverso/dense-hamilton-decompositions @ 7243fec)"
     relationship: "builds-on"
     note: "Its modules DenseHamDecomp.Robust and DenseHamDecomp.Main are imported for auxiliary lemmas. Its compared theorem (the case D ≥ (1/2 + ε)n) is not used."
-  - id: "PALOMAR-TODO (jtraverso/overfull-criteria @ 7d7c288, comparator.fixed-special-systems.json)"
+  - id: "PALOMAR-2026-12-19-000079 (jtraverso/overfull-criteria @ 7d7c288, comparator.fixed-special-systems.json)"
     relationship: "builds-on"
     note: >-
       Bipartite robust decomposition through fixed special path systems. Used in the proof of Theorem 1.3.5 in
